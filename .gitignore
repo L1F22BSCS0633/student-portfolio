@@ -1,0 +1,9 @@
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# OS files
+.DS_Store
