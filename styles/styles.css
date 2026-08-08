@@ -264,3 +264,55 @@ a {
         flex-direction: column;
     }
 }
+
+
+/* Events page */
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.event-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 5px solid #2563eb;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.event-date {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.event-type {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.event-card h3 {
+    margin-bottom: 12px;
+}
+
+.event-info {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+/* Events page responsive design */
+
+@media (max-width: 700px) {
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+}
